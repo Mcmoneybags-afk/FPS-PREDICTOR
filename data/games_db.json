@@ -1,0 +1,52 @@
+{
+  "games": {
+    "CYBERPUNK 2077": {
+      "category": "cpu_heavy",
+      "engine": "REDengine 4",
+      "release_year": 2020,
+      "has_ray_tracing": true
+    },
+    "CS2": {
+      "category": "esports",
+      "engine": "Source 2",
+      "release_year": 2023,
+      "has_ray_tracing": false
+    },
+    "BLACK MYTH WUKONG": {
+      "category": "cpu_heavy",
+      "engine": "Unreal Engine 5",
+      "release_year": 2024,
+      "has_ray_tracing": true
+    },
+    "FORTNITE": {
+      "category": "esports",
+      "engine": "Unreal Engine 5",
+      "release_year": 2017,
+      "has_ray_tracing": false
+    },
+    "RED DEAD REDEMPTION 2": {
+      "category": "cpu_heavy",
+      "engine": "RAGE",
+      "release_year": 2019,
+      "has_ray_tracing": false
+    },
+    "VALORANT": {
+      "category": "esports",
+      "engine": "Unreal Engine 4",
+      "release_year": 2020,
+      "has_ray_tracing": false
+    },
+    "MICROSOFT FLIGHT SIMULATOR": {
+      "category": "cpu_heavy",
+      "engine": "Asobo Engine",
+      "release_year": 2020,
+      "has_ray_tracing": false
+    },
+    "APEX LEGENDS": {
+      "category": "esports",
+      "engine": "Source Engine",
+      "release_year": 2019,
+      "has_ray_tracing": false
+    }
+  }
+}

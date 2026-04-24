@@ -1,0 +1,130 @@
+{
+  "gpus": {
+    "NVIDIA GEFORCE RTX 5070": {
+      "vram_gb": 12,
+      "architecture_year": 2025,
+      "tdp_watts": 250,
+      "core_count": 6144
+    },
+    "NVIDIA GEFORCE RTX 5080": {
+      "vram_gb": 16,
+      "architecture_year": 2025,
+      "tdp_watts": 320,
+      "core_count": 10752
+    },
+    "NVIDIA GEFORCE RTX 4070": {
+      "vram_gb": 12,
+      "architecture_year": 2022,
+      "tdp_watts": 200,
+      "core_count": 5888
+    },
+    "NVIDIA GEFORCE RTX 3060": {
+      "vram_gb": 12,
+      "architecture_year": 2021,
+      "tdp_watts": 170,
+      "core_count": 3584
+    },
+    "NVIDIA GEFORCE RTX 4090": {
+      "vram_gb": 24,
+      "architecture_year": 2022,
+      "tdp_watts": 450,
+      "core_count": 16384
+    },
+    "NVIDIA GEFORCE RTX 4080": {
+      "vram_gb": 16,
+      "architecture_year": 2022,
+      "tdp_watts": 320,
+      "core_count": 9728
+    },
+    "NVIDIA GEFORCE RTX 3080": {
+      "vram_gb": 10,
+      "architecture_year": 2020,
+      "tdp_watts": 320,
+      "core_count": 8704
+    },
+    "AMD RADEON RX 7900 XTX": {
+      "vram_gb": 24,
+      "architecture_year": 2022,
+      "tdp_watts": 355,
+      "core_count": 6144
+    },
+    "AMD RADEON RX 7800 XT": {
+      "vram_gb": 16,
+      "architecture_year": 2023,
+      "tdp_watts": 263,
+      "core_count": 3840
+    },
+    "AMD RADEON RX 6700 XT": {
+      "vram_gb": 12,
+      "architecture_year": 2021,
+      "tdp_watts": 230,
+      "core_count": 2560
+    }
+  },
+  "cpus": {
+    "AMD RYZEN 7 9700X": {
+      "cores": 8,
+      "threads": 16,
+      "boost_clock_ghz": 5.5,
+      "architecture_year": 2024,
+      "platform": "AMD AM5",
+      "timespy_score": null
+    },
+    "INTEL CORE I5 13600K": {
+      "cores": 14,
+      "threads": 20,
+      "boost_clock_ghz": 5.1,
+      "architecture_year": 2022,
+      "platform": "INTEL LGA1700",
+      "timespy_score": null
+    },
+    "AMD RYZEN 7 7800X3D": {
+      "cores": 8,
+      "threads": 16,
+      "boost_clock_ghz": 5.0,
+      "architecture_year": 2023,
+      "platform": "AMD AM5",
+      "timespy_score": null
+    },
+    "AMD RYZEN 9 7950X": {
+      "cores": 16,
+      "threads": 32,
+      "boost_clock_ghz": 5.7,
+      "architecture_year": 2022,
+      "platform": "AMD AM5",
+      "timespy_score": null
+    },
+    "AMD RYZEN 5 5600X": {
+      "cores": 6,
+      "threads": 12,
+      "boost_clock_ghz": 4.6,
+      "architecture_year": 2020,
+      "platform": "AMD AM4",
+      "timespy_score": null
+    },
+    "INTEL CORE I9 14900K": {
+      "cores": 24,
+      "threads": 32,
+      "boost_clock_ghz": 6.0,
+      "architecture_year": 2023,
+      "platform": "INTEL LGA1700",
+      "timespy_score": null
+    },
+    "INTEL CORE I7 13700K": {
+      "cores": 16,
+      "threads": 24,
+      "boost_clock_ghz": 5.4,
+      "architecture_year": 2022,
+      "platform": "INTEL LGA1700",
+      "timespy_score": null
+    },
+    "INTEL CORE I5 12400F": {
+      "cores": 6,
+      "threads": 12,
+      "boost_clock_ghz": 4.4,
+      "architecture_year": 2022,
+      "platform": "INTEL LGA1700",
+      "timespy_score": null
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "pending": [
+    {
+      "id": "994381e5-4e5c-45ab-b52f-b4180ed6b504",
+      "gpu_name": "NVIDIA GEFORCE RTX 5070",
+      "game_title": "BLACK MYTH WUKONG",
+      "fps_1080p": null,
+      "fps_1440p": 58,
+      "fps_4k": 20,
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "Nvidia RTX 5070 Review: RTX 4090 Performance? - KitGuru",
+          "url": "https://www.kitguru.net/components/graphic-cards/dominic-moass/nvidia-rtx-5070-review/all/1/",
+          "score": 0.8708723
+        },
+        {
+          "title": "NVIDIA is Selling Lies | RTX 5070 Founders Edition Review ...",
+          "url": "https://gamersnexus.net/gpus/nvidia-selling-lies-rtx-5070-founders-edition-review-benchmarks",
+          "score": 0.86331123
+        },
+        {
+          "title": "Nvidia GeForce RTX 5070 Laptop - Benchmarks and Specs",
+          "url": "https://www.notebookcheck.net/Nvidia-GeForce-RTX-5070-Laptop-Benchmarks-and-Specs.934942.0.html",
+          "score": 0.8559598
+        },
+        {
+          "title": "NVIDIA GeForce RTX 5070 Founders Edition Review - Average FPS",
+          "url": "https://www.techpowerup.com/review/nvidia-geforce-rtx-5070-founders-edition/33.html",
+          "score": 0.7171114
+        },
+        {
+          "title": "Black Myth Wukong PC benchmarks: A tour de force for Nvidia's ray ...",
+          "url": "https://www.tomshardware.com/pc-components/gpus/black-myth-wukong-pc-benchmarks-performance-analysis",
+          "score": 0.71113056
+        }
+      ],
+      "researched_at": "2026-04-24T13:26:33.275451+00:00"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+# Python Caches und kompilierte Dateien
+__pycache__/
+*.pyc
+
+# Virtuelle Umgebung (ganz wichtig!)
+.venv/
+env/
+
+# Umgebungsvariablen / Secrets
+.env
+
+# KI- und Projekt-Notizen
+CLAUDE.md
+
+# (Optional) Falls deine JSON-Dateien im data-Ordner lokal bleiben sollen 
+# und nicht auf GitHub landen dürfen, entferne die Rauten (#) hier drunter:
+# data/api_usage.json
+# data/benchmarks_db.json
+# data/games_db.json
+# data/hardware_db.json
+# data/pending_benchmarks.json
